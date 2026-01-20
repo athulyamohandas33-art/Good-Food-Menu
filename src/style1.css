@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sub1 {
+  background: linear-gradient(90deg, #ff9800, #ff5722);
+  height: 70px;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+}
+
+.sub1 h1 {
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+.u {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.u li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.u li a:hover {
+  color: #000;
+  transform: scale(1.1);
+}
+
+
+.iimg {
+  position: relative;
+  width: 100%;
+  height: 700px;
+  overflow: hidden;
+}
+
+.iimg img {
+  width: 100%;
+  /* height: 100%; */
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.iimg h1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  font-size: 60px;
+  font-weight: bold;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+  letter-spacing: 3px;
+}
+
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 40px 0;
+}
+
+.search-box input {
+  width: 320px;
+  padding: 12px 16px;
+  font-size: 16px;
+  border-radius: 25px;
+  border: 2px solid #ff9800;
+  outline: none;
+}
+
+.search-box button {
+  padding: 12px 28px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(90deg, #ff9800, #ff5722);
+  color: white;
+  cursor: pointer;
+}
+
+
+
+/* Tablet */
+@media (max-width: 768px) {
+  .sub1 {
+    padding: 0 20px;
+  }
+
+  .sub1 h1 {
+    font-size: 20px;
+  }
+
+  .u {
+    gap: 15px;
+  }
+
+  .iimg {
+    height: 450px;
+  }
+
+  .iimg h1 {
+    font-size: 40px;
+  }
+
+  .search-box input {
+    width: 260px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 320px) {
+  .sub1 {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .u {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .iimg {
+    height: 300px;
+  }
+
+  .iimg h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box input {
+    width: 90%;
+  }
+
+  .search-box button {
+    width: 60%;
+  }
+}
